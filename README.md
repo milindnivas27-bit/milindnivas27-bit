@@ -19,6 +19,10 @@ This profile serves as a living repository of my technical work, experiments, im
 - 🌱 Currently learning: DSA, Competitive Programming, C++, Python, and Mathematical Foundations of Machine Learning
 - 👥 Looking to collaborate on: Open-source projects, algorithmic implementations, developer tools, and research-oriented software
 
+<div align="center">
+  <img src="./fanum.gif" width="320" alt="Fanum throws broccoli" />
+</div>
+
 ### 🛠️ Tech Stack
 
 <p align="left">
